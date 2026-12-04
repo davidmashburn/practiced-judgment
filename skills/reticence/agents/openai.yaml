@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reticence"
+  short_description: "Keep implementation changes tightly scoped"
+  default_prompt: "Use $reticence to implement this with the smallest coherent change."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dialogic"
+  short_description: "Refine artifacts through explanation and probing"
+  default_prompt: "Use $dialogic to refine this artifact through an explainer–reviewer dialogue, then verify the changes."
