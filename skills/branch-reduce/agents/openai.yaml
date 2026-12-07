@@ -1,0 +1,4 @@
+interface:
+  display_name: "Branch Reduce"
+  short_description: "Decide merge order, including uncommitted work"
+  default_prompt: "Use $branch-reduce to decide which branch and worktree work should combine, in what order, and report uncommitted or unpushed work. Carry out integration only if it was requested."

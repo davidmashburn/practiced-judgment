@@ -1,6 +1,6 @@
 # Practiced Judgment
 
-Five agent skills for choosing names, challenging drafts, keeping changes in scope, and checking what actually shipped. Install whichever ones fit the work in front of you.
+Agent skills for choosing names, challenging drafts, keeping changes in scope, and checking what actually shipped. Install whichever ones fit the work in front of you.
 
 | Skill | When to use it | Try asking |
 | --- | --- | --- |
@@ -9,6 +9,11 @@ Five agent skills for choosing names, challenging drafts, keeping changes in sco
 | [Bean Counting](skills/bean-counting/SKILL.md) | Work is marked complete and you want to reconcile each promise with evidence. | “Compare this handoff to the original request. Which deliverables can you verify?” |
 | [Reticence](skills/reticence/SKILL.md) | A small fix sits next to tempting cleanup. | “Fix the empty-input bug with reticence. Include the regression check.” |
 | [Use a Rubric](skills/use-a-rubric/SKILL.md) | You need to decide between plausible options with competing goals. | “Compare these three designs for a keyboard user. Show which tradeoff decides the ranking.” |
+| [branch-reduce](skills/branch-reduce/SKILL.md) | Choose a merge order across branches and worktrees. | “Which branches should I merge first?” |
+| [choose-classifier-architecture](skills/choose-classifier-architecture/SKILL.md) | Compare rules, trained classifiers, and LLMs for a classification task. | “How should we classify routing requests?” |
+| [consequence-check](skills/consequence-check/SKILL.md) | Trace the downstream effects of a proposed action. | “Who would this retention change affect?” |
+| [prepare-change-for-review](skills/prepare-change-for-review/SKILL.md) | Give reviewers a reading path through a change. | “Where should the reviewer start?” |
+| [review-and-refine-writing](skills/review-and-refine-writing/SKILL.md) | Revise a draft using independent reader feedback. | “Can readers recover the main argument?” |
 
 ## Install
 

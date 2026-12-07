@@ -1,0 +1,4 @@
+interface:
+  display_name: "Choose Classifier Architecture"
+  short_description: "Choose rules, semantic models, or classifiers"
+  default_prompt: "Use $choose-classifier-architecture to recommend and validate a classifier architecture for this decision problem."
